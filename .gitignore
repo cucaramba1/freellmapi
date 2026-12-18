@@ -25,3 +25,8 @@ update-hermes.sh
 
 # Monetization planning — private, never committed
 monetization/
+
+# локальное: ключи, pid и логи launchd
+/freellmapi.config.json
+/.pid
+/launchd.*.log
